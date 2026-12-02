@@ -38,7 +38,12 @@ body {
   z-index: -3;
   animation: zoom 5s ease-in-out infinite alternate;
 }
-
+/*=============DISCORD ICONO==============*/
+.icono_discord{
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
 @keyframes zoom {
   from {
     transform: scale(1);
